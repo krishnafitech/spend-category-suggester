@@ -7,7 +7,7 @@ name = "spend-category-suggester"
 version = "0.1.0"
 description = "Suggest spend categories for transaction descriptions with a small naive Bayes model"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "Proprietary"}
 requires-python = ">=3.10"
 dependencies = []
 
